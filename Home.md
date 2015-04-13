@@ -2,13 +2,13 @@
 
 使用方法
 --------
-1.在您插件 plugin.yml 中的 depend 内添加 UsefulAPI。
+1.在您插件 plugin.yml 中的 depends 内添加 UsefulAPI。
 
 例如:
 ```yml
 name: MyPlugin
 main: me.xxx.plugin.Main
-depend: [UsefulAPI]
+depends: [UsefulAPI]
 ```
 
 2.导入 UsefulAPI 的Jar包。
